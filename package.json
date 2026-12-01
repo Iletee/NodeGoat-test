@@ -41,7 +41,7 @@
   },
   "devDependencies": {
     "async": "^3.2.6",
-    "cross-env": "^7.0.2",
+    "cross-env": "^10.1.0",
     "cypress": "^15.18.1",
     "grunt": "^1.6.2",
     "grunt-cli": "^1.5.0",
