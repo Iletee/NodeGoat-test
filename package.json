@@ -56,7 +56,7 @@
     "grunt-retire": "^1.0.9",
     "jshint": "^2.13.6",
     "mocha": "^11.7.6",
-    "nodemon": "^1.19.1",
+    "nodemon": "^3.1.14",
     "selenium-webdriver": "^2.53.2",
     "should": "^13.2.3",
     "zaproxy": "^0.2.0"
